@@ -141,37 +141,14 @@ main h2 {
 
 .destaque-brown {
     color: var(--brown800);
-    padding-right: 400px;
-    text-align: left;
-    max-width: 20px;
-}
-
-.nutricional li {
-  display: grid;
-  grid-template-columns: 1fr auto;
-  padding: 12px 0;
-  border-bottom: 1px solid #e0e0e0;
+    font-weight: 500; 
 }
 
 
-@media (max-width: 768px) {
-  .destaque-brown {
-    padding-right: 50px;
-  }
-  main h1 {
-    font-size: 36px;
-  }
+table {
+    width: 100%;
 }
-
-@media (min-width: 769px) and (max-width: 900px) {
-  .destaque-brown {
-    padding-right: 200px;
-  }
+td {
+    border-bottom: 1px solid #e0e0e0;
+    padding: 20px;
 }
-
-@media (min-width: 901px) {
-  .destaque-brown {
-    padding-right: 400px;
-  }
-}
-
