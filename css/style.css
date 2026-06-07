@@ -30,6 +30,7 @@
 
 * {
     margin: 0;
+    
 }
 body {
     background-color: var(--stone100);
@@ -136,10 +137,6 @@ main h2 {
     padding-right: 400px;
     text-align: left;
     max-width: 20px;
-}
-
-#nutricional li{
-    border-bottom: 1px solid black;
 }
 
 #nutricional li {
