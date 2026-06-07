@@ -54,7 +54,7 @@ main h1 {
     font-family:  'title' ,serif ;
     font-size: var(--font-titulo);
     color: rgba(0, 0, 0, 0.775);
-    margin-bottom: -5px ;
+    margin-bottom: 20px ;
 }
 main p {
     font-family: 'padrao', sans-serif;
@@ -153,6 +153,9 @@ main h2 {
 @media (max-width: 768px) {
   .destaque-brown {
     padding-right: 50px;
+  }
+  main h1 {
+    font-size: 36px;
   }
 }
 
