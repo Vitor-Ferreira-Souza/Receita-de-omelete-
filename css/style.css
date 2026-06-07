@@ -30,8 +30,15 @@
 
 * {
     margin: 0;
-    
+    box-sizing: border-box;
 }
+*::after {
+    box-sizing: border-box;
+}
+*::before {
+    box-sizing: border-box;
+}
+
 body {
     background-color: var(--stone100);
     font-family: padrao, sans-serif;
@@ -69,11 +76,11 @@ main .item-lista {
     font-weight: 600;
 }
 
-#time {
+.time {
     padding: 15px 15px 5px 15px;
     margin-bottom: 15px;
 }
-#time h2 {
+.time h2 {
     color: var(--rose800);
     font-size: var(--font-subtitulo2);
     font-family: 'padrao';
@@ -139,7 +146,7 @@ main h2 {
     max-width: 20px;
 }
 
-#nutricional li {
+.nutricional li {
   display: grid;
   grid-template-columns: 1fr auto;
   padding: 12px 0;
