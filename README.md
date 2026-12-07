@@ -24,6 +24,10 @@ A página apresenta uma receita com imagem ilustrativa, tempo de preparo, ingred
 - CSS3
 - Fontes locais Young Serif e Outfit
 
+## Acesso ao projeto
+
+Link: https://vitor-ferreira-souza.github.io/Receita-de-omelete-/
+
 ## Licença
 
 Este projeto está licenciado sob a licença MIT. Consulte o arquivo [LICENSE](./LICENSE).
